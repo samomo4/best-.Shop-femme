@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>متجر الأناقة</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>متجر الأناقة</h1>
+    <nav>
+      <button onclick="toggleDarkMode()">🌙</button>
+      <select onchange="changeLanguage(this.value)">
+        <option value="ar">العربية</option>
+        <option value="en">English</option>
+      </select>
+    </nav>
+  </header>
+
+  <main>
+    <section class="promo">
+      <video controls src="marketing.mp4"></video>
+      <img src="promo1.jpg" alt="عروض" />
+    </section>
+
+    <section class="products">
+      <div class="product">
+        <img src="dress1.jpg" alt="فستان 1">
+        <h2>فستان صيفي أنيق</h2>
+        <p>السعر: 2000 دج</p>
+        <button onclick="buyNow('فستان صيفي أنيق', 4500)">اشتر الآن</button>
+      </div>
+      <div class="product">
+        <img src="dress2.jpg" alt="فستان 2">
+        <h2>فستان سهرة فخم</h2>
+        <p>السعر: 2800 دج</p>
+        <button onclick="buyNow('فستان سهرة فخم', 8500)">اشتر الآن</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a href="cart.html">🛒 سلة المشتريات</a>
+    <button onclick="openSettings()">⚙️ إعدادات</button>
+    <p>&copy; 2025 متجر الأناقة</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>سلة المشتريات</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>🛒 سلة المشتريات</h1>
+    <a href="index.html">⬅️ العودة للمتجر</a>
+  </header>
+
+  <main style="text-align:center; padding:2rem;">
+    <p>لم يتم إضافة أي منتجات بعد.</p>
+    <!-- لاحقاً يمكن استخدام localStorage أو قاعدة بيانات لعرض المنتجات المضافة -->
+  </main>
+</body>
+</html>
